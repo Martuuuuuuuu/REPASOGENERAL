@@ -46,3 +46,10 @@
 
 ### Corrección de imagen
 - Se corrigió el nombre de la imágen anteriormente llamada `taza_memoria` a `traza_memoria` por error de tipeo.
+
+## [1.4.0] - 2026-11-19
+
+### Manuales
+- Se eliminó el archivo `.gitkeep`.
+- Se reemplazó el archivo eliminado `.gitkeep` por la carpeta `manuales/`.
+- Se agregaron los manuales `manual_programador_v1.0.0.pdf` y `manual_usuario_v1.0.0.pdf` dentro de la carpeta `manuales/`.
