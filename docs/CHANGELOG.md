@@ -53,3 +53,9 @@
 - Se eliminó el archivo `.gitkeep`.
 - Se reemplazó el archivo eliminado `.gitkeep` por la carpeta `manuales/`.
 - Se agregaron los manuales `manual_programador_v1.0.0.pdf` y `manual_usuario_v1.0.0.pdf` dentro de la carpeta `manuales/`.
+
+## [] - 2026-11-29
+
+### Informe
+
+- Se agregó el informe `InformeEEST1_LPR2026_ACT06_G03_Informe_v1.0.0.pdf` dentro de la carpeta `docs/` (cabe aclarar que no es el definitivo, se sube a estas instancias por cuestiones de capturas).
